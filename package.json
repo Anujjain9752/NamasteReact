@@ -2,8 +2,11 @@
   "name": "namastereact",
   "version": "1.0.0",
   "description": "This is namaste React by Akshay Saini",
-  "scripts": {
-    "test": "jest"
+ "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest",
+    "watch-test": "jest --watch"
   },
   "repository": {
     "type": "git",
@@ -27,3 +30,5 @@
     "last 2 versions"
   ]
 }
+
+
